@@ -1,0 +1,382 @@
+/* SwimManager - Dark Mode Theme (shadcn-inspired) */
+
+/* ============================================
+   ROOT - Dark Theme Variables
+   ============================================ */
+.root {
+    -fx-font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #09090b;
+
+    /* Dark Theme Colors */
+    -bg-primary: #09090b;
+    -bg-secondary: #18181b;
+    -bg-card: #1c1c1f;
+    -bg-elevated: #27272a;
+    -bg-hover: #3f3f46;
+
+    -border-color: #27272a;
+    -border-hover: #3f3f46;
+
+    -text-primary: #fafafa;
+    -text-secondary: #a1a1aa;
+    -text-muted: #71717a;
+
+    /* Accent Colors */
+    -accent-blue: #3b82f6;
+    -accent-cyan: #22d3ee;
+    -accent-green: #22c55e;
+    -accent-amber: #f59e0b;
+    -accent-purple: #a855f7;
+    -accent-rose: #f43f5e;
+}
+
+/* ============================================
+   LOGIN PAGE - Dark Split Layout
+   ============================================ */
+.login-left-panel {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #09090b 0%, #18181b 50%, #1e3a5f 100%);
+}
+
+.login-right-panel {
+    -fx-background-color: #09090b;
+}
+
+.login-card {
+    -fx-background-color: #18181b;
+    -fx-background-radius: 16;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+}
+
+/* ============================================
+   NAVIGATION - Dark Sidebar
+   ============================================ */
+.side-nav {
+    -fx-background-color: #09090b;
+    -fx-border-color: #27272a;
+    -fx-border-width: 0 1 0 0;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a1a1aa;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-padding: 14 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #27272a;
+    -fx-text-fill: #fafafa;
+}
+
+.nav-button-active {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+}
+
+/* ============================================
+   CONTENT AREA - Dark Background
+   ============================================ */
+.content-area {
+    -fx-background-color: #09090b;
+}
+
+.page-title {
+    -fx-text-fill: #fafafa;
+    -fx-font-weight: 800;
+}
+
+.page-subtitle {
+    -fx-text-fill: #71717a;
+}
+
+/* ============================================
+   CARDS - Dark Elevated Style
+   ============================================ */
+.card {
+    -fx-background-color: #18181b;
+    -fx-background-radius: 12;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 24;
+}
+
+.card:hover {
+    -fx-border-color: #3f3f46;
+}
+
+.card-title {
+    -fx-text-fill: #fafafa;
+    -fx-font-weight: 700;
+}
+
+.card-subtitle {
+    -fx-text-fill: #71717a;
+}
+
+/* ============================================
+   STAT CARDS - Gradient on Dark
+   ============================================ */
+.stat-card {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 24;
+}
+
+.stat-card-blue {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #1e3a8a, #1d4ed8);
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 1;
+}
+
+.stat-card-cyan {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #164e63, #0891b2);
+    -fx-border-color: #22d3ee;
+    -fx-border-width: 1;
+}
+
+.stat-card-green {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #14532d, #16a34a);
+    -fx-border-color: #22c55e;
+    -fx-border-width: 1;
+}
+
+.stat-card-amber {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #78350f, #d97706);
+    -fx-border-color: #f59e0b;
+    -fx-border-width: 1;
+}
+
+.stat-value {
+    -fx-text-fill: white;
+    -fx-font-weight: 800;
+}
+
+.stat-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+}
+
+/* ============================================
+   BUTTONS - Dark Theme
+   ============================================ */
+.btn-primary {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-padding: 12 24;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #2563eb;
+}
+
+.btn-secondary {
+    -fx-background-color: #27272a;
+    -fx-text-fill: #fafafa;
+    -fx-font-weight: 600;
+    -fx-padding: 12 24;
+    -fx-background-radius: 8;
+    -fx-border-color: #3f3f46;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #3f3f46;
+}
+
+.btn-ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a1a1aa;
+    -fx-padding: 8 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-ghost:hover {
+    -fx-background-color: #27272a;
+    -fx-text-fill: #fafafa;
+}
+
+/* ============================================
+   INPUTS - Dark Style
+   ============================================ */
+.text-field,
+.text-input {
+    -fx-background-color: #18181b;
+    -fx-text-fill: #fafafa;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12 16;
+    -fx-prompt-text-fill: #71717a;
+}
+
+.text-field:focused,
+.text-input:focused {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: #18181b;
+}
+
+/* MaterialFX TextField Icon Styling */
+.mfx-text-field .leading-icon-container {
+    -fx-padding: 0 10 0 12;
+}
+
+.mfx-text-field .leading-icon {
+    -fx-icon-color: #71717a;
+    -fx-icon-size: 16;
+}
+
+.mfx-text-field:focused .leading-icon {
+    -fx-icon-color: #3b82f6;
+}
+
+.combo-box {
+    -fx-background-color: #18181b;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #fafafa;
+    -fx-background-color: #18181b;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #18181b;
+    -fx-border-color: #27272a;
+}
+
+/* ============================================
+   TABLES - Zinc/Shadcn Style
+   ============================================ */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 8 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #27272a transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #a1a1aa;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 16;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #27272a transparent;
+    -fx-cell-size: 56px;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #27272a40;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #27272a80;
+}
+
+.table-view .table-cell {
+    -fx-padding: 0 16;
+    -fx-text-fill: #fafafa;
+    -fx-alignment: center-left;
+    -fx-border-color: transparent #27272a transparent transparent;
+    /* Subtle vertical lines */
+}
+
+/* Pagination & Selection Status Footer */
+.table-footer {
+    -fx-padding: 16 0;
+    -fx-border-color: #27272a transparent transparent transparent;
+}
+
+.selection-status {
+    -fx-text-fill: #71717a;
+    -fx-font-size: 13px;
+}
+
+.pagination-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 6;
+    -fx-text-fill: #fafafa;
+    -fx-padding: 6 12;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.pagination-button:hover {
+    -fx-background-color: #27272a;
+}
+
+.pagination-button:disabled {
+    -fx-opacity: 0.4;
+}
+
+/* Ellipsis Menu Button */
+.action-menu-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+}
+
+.action-menu-button:hover {
+    -fx-background-color: #27272a;
+}
+
+.action-menu-button .context-menu {
+    -fx-background-color: #18181b;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 8;
+    -fx-padding: 4;
+}
+
+.action-menu-button .menu-item {
+    -fx-padding: 8 12;
+    -fx-background-radius: 4;
+}
+
+.action-menu-button .menu-item:focused {
+    -fx-background-color: #27272a;
+}
+
+.action-menu-button .menu-item .label {
+    -fx-text-fill: #fafafa;
+    -fx-font-size: 13px;
+}
+
+/* Column Selection Checkbox */
+.mfx-checkbox .box {
+    -fx-background-color: #18181b;
+    -fx-border-color: #27272a;
+    -fx-border-radius: 4;
+}
+
+.mfx-checkbox:selected .box {
+    -fx-background-color: #3b82f6;
+    -fx-border-color: #3b82f6;
+}
